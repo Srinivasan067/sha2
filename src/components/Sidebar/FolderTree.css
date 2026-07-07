@@ -1,0 +1,72 @@
+.folder-tree {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.folder-tree__node {
+  margin: 0;
+}
+
+.folder-tree__folder,
+.folder-tree__item {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.65rem 0.75rem;
+  border: none;
+  border-radius: 0.5rem;
+  background: transparent;
+  color: var(--text-h);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.folder-tree__folder:hover,
+.folder-tree__item:hover {
+  background: var(--surface-hover);
+}
+
+.folder-tree__item--selected {
+  background: var(--accent-bg);
+  color: var(--accent);
+}
+
+.folder-tree__children {
+  list-style: none;
+  margin: 0.25rem 0 0.5rem;
+  padding: 0 0 0 1.25rem;
+}
+
+.folder-tree__child {
+  margin: 0.15rem 0;
+}
+
+.folder-tree__chevron {
+  display: inline-flex;
+  width: 0.75rem;
+  font-size: 0.65rem;
+  color: var(--text-muted);
+  transition: transform 0.15s ease;
+}
+
+.folder-tree__chevron--open {
+  transform: rotate(90deg);
+}
+
+.folder-tree__icon {
+  flex-shrink: 0;
+  font-size: 1rem;
+  line-height: 1;
+}
+
+.folder-tree__label {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
